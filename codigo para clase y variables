@@ -1,0 +1,32 @@
+package com.mycompany.calculo.de.imc;
+
+/**
+ *
+ * @author Home
+ */
+public class CALCULODEIMC {
+private double p,e;
+
+    /**
+     * @param p the p to set
+     */
+    public void setP(double p) {
+        this.p = p;
+    }
+
+    /**
+     * @param e the e to set
+     */
+    public void setE(double e) {
+        this.e = e;
+    }
+    
+public double IMC()
+{
+    double rimc;
+    double e2;
+    e2=e*e;
+    rimc= p / e2;
+return rimc;
+}
+}
